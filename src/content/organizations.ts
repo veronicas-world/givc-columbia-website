@@ -50,8 +50,9 @@ export const representedOrganizations: RepresentedOrganization[] = [
   {
     id: 'lightspeed-venture-partners',
     name: 'Lightspeed Venture Partners',
-    logo: '/images/organizations/lightspeed-venture-partners.svg',
-    source: 'https://commons.wikimedia.org/wiki/File:LSVP_Horizontal_Logo.svg',
+    logo: '/images/organizations/lightspeed-venture-partners.png',
+    source: 'Chapter-supplied artwork',
+    scale: 1.75,
   },
   {
     id: 'nea',

@@ -107,7 +107,7 @@ Shown under "Where our members are represented" on Home. They describe where mem
 | `factory.svg` | Factory | https://factory.ai/ (site header wordmark) |
 | `elliott-management.svg` | Elliott Management | https://commons.wikimedia.org/wiki/File:Elliott_Management_Corporation_logo.svg |
 | `goldman-sachs.svg` | Goldman Sachs | https://commons.wikimedia.org/wiki/File:Goldman_Sachs_2022_Black.svg |
-| `lightspeed-venture-partners.svg` | Lightspeed Venture Partners | https://commons.wikimedia.org/wiki/File:LSVP_Horizontal_Logo.svg |
+| `lightspeed-venture-partners.png` | Lightspeed Venture Partners | Chapter-supplied artwork. Removed the white background and cropped the transparent padding around the stacked mark and wordmark. |
 | `nea.svg` | New Enterprise Associates (NEA) | https://commons.wikimedia.org/wiki/File:New_Enterprise_Associates_Logo.svg |
 | `general-catalyst.svg` | General Catalyst | https://commons.wikimedia.org/wiki/File:General_Catalyst_Logo.svg |
 | `exceptional-capital.png` | Exceptional Capital | https://www.exceptionalcap.com/ (site header logo) |
