@@ -46,6 +46,7 @@ Photos carry no visible captions or credits on the site except on About: past-sp
 | `chapter-fellowship.jpg` | 1024 x 539 | User-supplied photo of students in a lecture hall at a Girls Into VC event (2026-10-16) | Fellowship column on About. Copied unchanged from the supplied JPEG. |
 | `chapter-continued-education.jpg` | 851 x 756 | User-supplied photo of four women seated together at a gathering (2026-10-16) | Continued Education column on About. Cropped from the supplied 878 x 784 JPEG to remove its light outer margin; CSS crop focuses at 50% 35%. |
 | `chapter-community.jpg` | 1024 x 889 | User-supplied group photo of four women at a Girls Into VC event (2026-10-16) | Community column on About. Copied unchanged from the supplied JPEG. |
+| `site-visit-nea.jpg` | 819 x 615 | Photo from the chapter's site visit to NEA, supplied by the user for the Fall 2026 recap (`design-preview/fall-2026-wrapped/photos/speakers/nea.jpg`) | Pink bands at the top and bottom of the supplied image cropped away; not resized. Shown first under Site visits on About with a short caption linking to nea.com. |
 | `site-visit-factory-build.jpg` | 1069 x 768 | Photo from the chapter's site visit to Factory's New York City office, supplied by the user on 2026-11-21 as `IMG_9353.heic` | Converted from HEIC to JPEG (quality 88) at native size. Shown under Site visits on About with the visit recap as its caption. |
 | `speaker-avni-barman.jpg` | 800 x 800 | User-supplied photo (2026-10-16) | Portrait of Avni Barman on About. Copied unchanged from the supplied JPEG. |
 | `speaker-andrea-wang.jpg` | 800 x 800 | User-supplied photo (2026-10-16) | Portrait of Andrea Wang on About. Copied unchanged from the supplied JPEG. |
@@ -54,6 +55,8 @@ Photos carry no visible captions or credits on the site except on About: past-sp
 | `speaker-lori-berenberg.jpg` | 800 x 800 | User-supplied photo (2026-10-16) | Portrait of Lori Berenberg on About. Copied unchanged from the supplied JPEG. |
 | `speaker-nicole-ripka.jpg` | 800 x 800 | User-supplied photo (2026-10-16) | Portrait of Nicole Ripka on About. Copied unchanged from the supplied JPEG. |
 | `speaker-irene-wu.jpg` | 800 x 800 | User-supplied photo (2026-10-16) | Portrait of Irene Wu on About. Copied unchanged from the supplied JPEG. |
+| `speaker-dorothy-chang.jpg` | 800 x 800 | User-supplied photo (2026-12-14) | Portrait of Dorothy Chang on About, captioned "Venture Partner, Flybridge". Copied unchanged from the supplied JPEG. |
+| `speaker-sarah-phillips.jpg` | 800 x 800 | User-supplied photo (2026-12-14) | Portrait of Sarah Phillips on About, captioned "CEO Emerita, Girls Into VC". Copied unchanged from the supplied JPEG. Spelling follows https://www.girlsintovc.com/. |
 
 The 2500-pixel files were downloaded in full and their decoded dimensions checked; they are not a CDN size parameter. Girls Into VC publishes no license or photographer credit for its photos. They are used with the user's authorization; confirm publication rights before a public launch.
 

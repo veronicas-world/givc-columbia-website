@@ -259,6 +259,8 @@ describe('AboutPage', () => {
       'Lori BerenbergBloomberg Beta',
       'Nicole RipkaThe Collaborative Fund',
       'Irene WuAngel investor',
+      'Dorothy ChangVenture Partner, Flybridge',
+      'Sarah PhillipsCEO Emerita, Girls Into VC',
     ]);
     for (const figure of figures) {
       const name = figure.querySelector('.speaker-name')!.textContent!;
@@ -267,7 +269,7 @@ describe('AboutPage', () => {
     expect(speakers.textContent).not.toMatch(/Weng|Andreessen|January|February|March|April|May \d|Pupin|Lerner/);
   });
 
-  it('follows speaker events with site visits: the Factory photo captioned with a factory.com link', () => {
+  it('follows speaker events with site visits: NEA then Factory, each captioned with a link to the host', () => {
     renderPage(<AboutPage />);
     const speakers = screen.getByRole('region', { name: 'Speaker events' });
     const visits = screen.getByRole('region', { name: 'Site visits' });
@@ -277,9 +279,15 @@ describe('AboutPage', () => {
     expect(visits.textContent).toMatch(/startups and venture capital firms across New York City/);
 
     const images = within(visits).getAllByRole('img');
-    expect(images).toHaveLength(1);
-    expect(images[0]).toHaveAttribute('src', siteVisitPhotos.factory.src);
-    const caption = visits.querySelector('figcaption')!;
+    expect(images).toHaveLength(2);
+    expect(images[0]).toHaveAttribute('src', siteVisitPhotos.nea.src);
+    expect(images[1]).toHaveAttribute('src', siteVisitPhotos.factory.src);
+    const [neaCaption, caption] = [...visits.querySelectorAll('figcaption')] as [HTMLElement, HTMLElement];
+    expect(neaCaption.textContent!.replace(' (opens in a new tab)', '')).toBe('NEA hosted the chapter for a site visit.');
+    const neaLink = within(neaCaption).getByRole('link', { name: /^NEA/ });
+    expect(neaLink).toHaveAttribute('href', 'https://www.nea.com');
+    expect(neaCaption.firstElementChild).toBe(neaLink);
+    expect(visits.textContent).not.toMatch(/Alexa|Grabelle/);
     expect(caption.textContent!.replace(' (opens in a new tab)', '')).toBe(
       'Factory hosted the chapter at its New York City office for the Columbia x NYU Docking Station. Members heard from the team, watched a live product demo, and then built a working app with Droids, Factory’s AI software engineering agents.',
     );

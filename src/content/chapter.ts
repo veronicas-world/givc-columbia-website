@@ -49,7 +49,7 @@ export const activities: Activity[] = [
 
 export interface PastSpeaker {
   /** Matches the speaker's key in `speakerPhotos`. */
-  id: 'avniBarman' | 'andreaWang' | 'joshuaBrowder' | 'daniellaCohen' | 'loriBerenberg' | 'nicoleRipka' | 'ireneWu';
+  id: 'avniBarman' | 'andreaWang' | 'joshuaBrowder' | 'daniellaCohen' | 'loriBerenberg' | 'nicoleRipka' | 'ireneWu' | 'dorothyChang' | 'sarahPhillips';
   name: string;
   role: string;
 }
@@ -63,6 +63,8 @@ export const pastSpeakers: PastSpeaker[] = [
   { id: 'loriBerenberg', name: 'Lori Berenberg', role: 'Bloomberg Beta' },
   { id: 'nicoleRipka', name: 'Nicole Ripka', role: 'The Collaborative Fund' },
   { id: 'ireneWu', name: 'Irene Wu', role: 'Angel investor' },
+  { id: 'dorothyChang', name: 'Dorothy Chang', role: 'Venture Partner, Flybridge' },
+  { id: 'sarahPhillips', name: 'Sarah Phillips', role: 'CEO Emerita, Girls Into VC' },
 ];
 
 export const reasonsToJoin: string[] = [
@@ -99,7 +101,7 @@ export const siteVisitsIntro =
 
 export interface SiteVisit {
   /** Matches the visit's key in `siteVisitPhotos`. */
-  id: 'factory';
+  id: 'nea' | 'factory';
   host: string;
   hostUrl: string;
   /** Follows the linked host name in the photo caption. */
@@ -108,6 +110,12 @@ export interface SiteVisit {
 
 /** Chapter-supplied site visit recaps, newest first. Dates are not listed. */
 export const siteVisits: SiteVisit[] = [
+  {
+    id: 'nea',
+    host: 'NEA',
+    hostUrl: 'https://www.nea.com',
+    captionRest: ' hosted the chapter for a site visit.',
+  },
   {
     id: 'factory',
     host: 'Factory',

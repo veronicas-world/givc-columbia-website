@@ -1639,8 +1639,9 @@ main.main-full {
   color: var(--navy);
 }
 
-.home-intro-photo {
-  margin-top: clamp(2rem, 5vw, 4rem);
+/* The child selector outranks the later .photo-frame margin reset. */
+.home-intro > .home-intro-photo {
+  margin-top: clamp(2.5rem, 9vw, 4rem);
   transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
@@ -1671,7 +1672,7 @@ main.main-full {
     grid-area: 2 / 1;
   }
 
-  .home-intro-photo {
+  .home-intro > .home-intro-photo {
     grid-area: 1 / 2 / -1;
     margin-top: 0;
   }

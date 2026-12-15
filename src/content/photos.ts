@@ -135,6 +135,15 @@ export const chapterActivityPhotos = {
 
 /** Photos from chapter site visits, keyed by `SiteVisit.id` and captioned with the visit recap. */
 export const siteVisitPhotos = {
+  nea: {
+    src: '/images/photos/site-visit-nea.jpg',
+    alt: 'Students standing and smiling around a long white conference table in a meeting room',
+    width: 819,
+    height: 615,
+    focus: '50% 50%',
+    sourceNote:
+      'Photo from the chapter’s site visit to NEA, supplied by the user for the Fall 2026 recap; the pink bands at the top and bottom were cropped away.',
+  },
   factory: {
     src: '/images/photos/site-visit-factory-build.jpg',
     alt: 'Students coding on laptops at long tables facing two large screens, with orange, black and white balloons',
@@ -208,6 +217,22 @@ export const speakerPhotos = {
     height: 800,
     focus: '50% 50%',
     sourceNote: suppliedSpeakerNote,
+  },
+  dorothyChang: {
+    src: '/images/photos/speaker-dorothy-chang.jpg',
+    alt: 'Portrait of Dorothy Chang',
+    width: 800,
+    height: 800,
+    focus: '50% 50%',
+    sourceNote: 'Photo supplied by the user on 2026-12-14; copied unchanged.',
+  },
+  sarahPhillips: {
+    src: '/images/photos/speaker-sarah-phillips.jpg',
+    alt: 'Portrait of Sarah Phillips',
+    width: 800,
+    height: 800,
+    focus: '50% 50%',
+    sourceNote: 'Photo supplied by the user on 2026-12-14; copied unchanged.',
   },
 } satisfies Record<PastSpeaker['id'], SitePhoto>;
 
